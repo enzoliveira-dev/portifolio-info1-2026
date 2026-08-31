@@ -18,7 +18,7 @@
     background-color: blue;
     height: 45px;
     width: 45px;
-    margin: 20px
+    margin: 20px;
     align-self: self-start;
 }
 
@@ -26,13 +26,13 @@
     background-color: red;
     height: 45px;
     width: 45px;
-    margin: 20px
+    margin: 20px;
 }
 
 .quadrado-amarelo{
     background-color: yellow;
     height: 45px;
     width: 45px;
-    margin: 20px
+    margin: 20px;
     align-self: self-end;
 }
