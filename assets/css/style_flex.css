@@ -3,11 +3,35 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-direction: row;
+    flex-direction: column;
 }
 
 .quadrado{
     background-color: red;
+    height: 45px;
+    width: 45px;
+    margin: 20px
+
+}
+
+.quadrado-azul{
+    background-color: blue;
+    height: 45px;
+    width: 45px;
+    margin: 20px
+
+}
+
+.quadrado-vermelho{
+    background-color: red;
+    height: 45px;
+    width: 45px;
+    margin: 20px
+
+}
+
+.quadrado-amarelo{
+    background-color: yellow;
     height: 45px;
     width: 45px;
     margin: 20px
