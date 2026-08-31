@@ -19,7 +19,7 @@
     height: 45px;
     width: 45px;
     margin: 20px
-
+    align-self: self-start;
 }
 
 .quadrado-vermelho{
@@ -27,7 +27,6 @@
     height: 45px;
     width: 45px;
     margin: 20px
-
 }
 
 .quadrado-amarelo{
@@ -35,5 +34,5 @@
     height: 45px;
     width: 45px;
     margin: 20px
-
+    align-self: self-end;
 }
